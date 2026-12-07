@@ -1,3 +1,4 @@
+**Live prototype:** https://bijilagm.github.io/groundwork-business-planning-platform/groundwork-prototype.html
 # groundwork-business-planning-platform
 Business location and funding intelligence platform helping entrepreneurs identify high-opportunity neighborhoods and discover relevant funding programs.
 # Groundwork
